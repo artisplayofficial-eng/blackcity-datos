@@ -1,15 +1,6 @@
 {
  "paquetes": [
   {
-   "id": "prueba",
-   "nombre": "Paquete de prueba",
-   "archivo": "blackcity_prueba.pck",
-   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_prueba.pck",
-   "bytes": 535336,
-   "sha256": "32e04c6a69c77c817bab569cb97cf1aa45aac4d949c8dc79704f3febcedf50f7",
-   "version_min": 1460
-  },
-  {
    "id": "comun",
    "nombre": "Materiales de las zonas nuevas",
    "archivo": "blackcity_comun.pck",
@@ -27,5 +18,8 @@
    "sha256": "6fb47b69127ce3c87431f6f9b79eeb78afac338795ed315d730c609dfb985592",
    "version_min": 1466
   }
+ ],
+ "retirar": [
+  "prueba"
  ]
 }
