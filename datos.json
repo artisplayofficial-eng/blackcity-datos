@@ -19,15 +19,6 @@
    "version_min": 1466
   },
   {
-   "id": "norte_o",
-   "nombre": "Lugo norte (oeste)",
-   "archivo": "blackcity_norte_o.pck",
-   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_o.pck",
-   "bytes": 10242572,
-   "sha256": "8424049fb8428619454082d7b9aad56abfbd1aae376c6cec69ed609dae9e37b3",
-   "version_min": 1466
-  },
-  {
    "id": "norte_e",
    "nombre": "Lugo norte (este)",
    "archivo": "blackcity_norte_e.pck",
@@ -35,6 +26,15 @@
    "bytes": 6603948,
    "sha256": "6ad007058592d001e8704ffc7fecd4ccc66373043ca329d69d992b52aa604b39",
    "version_min": 1466
+  },
+  {
+   "id": "norte_o",
+   "nombre": "Lugo norte (oeste)",
+   "archivo": "blackcity_norte_o.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_o.pck",
+   "bytes": 25687476,
+   "sha256": "9424287cd1fc00cbc7eeb1e9d523a18877b0c9cf9b09a33cf50268d2b98f9d8f",
+   "version_min": 1469
   }
  ],
  "retirar": [
