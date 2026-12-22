@@ -17,6 +17,15 @@
    "bytes": 7803804,
    "sha256": "4aa826922e637317c85bd96a94355f0947e124a085df39b5516cc82464ea232f",
    "version_min": 1466
+  },
+  {
+   "id": "norte_o",
+   "nombre": "Lugo norte (oeste)",
+   "archivo": "blackcity_norte_o.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_o.pck",
+   "bytes": 10244604,
+   "sha256": "99a5eadbb4341389f7b5e7a4321a5ef2e7cd50a89fe53c2250757d6c0287c474",
+   "version_min": 1466
   }
  ],
  "retirar": [
