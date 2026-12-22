@@ -5,8 +5,8 @@
    "nombre": "Paquete de prueba",
    "archivo": "blackcity_prueba.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_prueba.pck",
-   "bytes": 535320,
-   "sha256": "a1123006eed26b6a5c1f26d5f48b56b86104799011b249e38dccdae8eae867c2",
+   "bytes": 535336,
+   "sha256": "32e04c6a69c77c817bab569cb97cf1aa45aac4d949c8dc79704f3febcedf50f7",
    "version_min": 1460
   }
  ]
