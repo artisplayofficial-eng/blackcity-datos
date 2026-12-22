@@ -17,6 +17,15 @@
    "bytes": 7447128,
    "sha256": "83b8887ef542660e0b099f804943b81d277b1735bb7d164a19b85024c0f8d928",
    "version_min": 1466
+  },
+  {
+   "id": "norte_c",
+   "nombre": "Lugo norte (centro)",
+   "archivo": "blackcity_norte_c.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_c.pck",
+   "bytes": 7612780,
+   "sha256": "6fb47b69127ce3c87431f6f9b79eeb78afac338795ed315d730c609dfb985592",
+   "version_min": 1466
   }
  ]
 }
