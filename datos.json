@@ -8,6 +8,15 @@
    "bytes": 535336,
    "sha256": "32e04c6a69c77c817bab569cb97cf1aa45aac4d949c8dc79704f3febcedf50f7",
    "version_min": 1460
+  },
+  {
+   "id": "comun",
+   "nombre": "Materiales de las zonas nuevas",
+   "archivo": "blackcity_comun.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_comun.pck",
+   "bytes": 7447128,
+   "sha256": "83b8887ef542660e0b099f804943b81d277b1735bb7d164a19b85024c0f8d928",
+   "version_min": 1466
   }
  ]
 }
