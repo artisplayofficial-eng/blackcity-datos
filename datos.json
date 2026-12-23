@@ -35,6 +35,15 @@
    "bytes": 60637588,
    "sha256": "e523cc91ca3bcb47f54a27a3d7d03dae3d74702b0781840ed3fc0bc728d00a4b",
    "version_min": 1471
+  },
+  {
+   "id": "centro",
+   "nombre": "Lugo centro detallado",
+   "archivo": "blackcity_centro.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_centro.pck",
+   "bytes": 14527120,
+   "sha256": "b379ff87601d69b56b5fcbc703d0f343e528b944190de17763884852f36ae1b6",
+   "version_min": 290
   }
  ],
  "retirar": [
