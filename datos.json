@@ -19,15 +19,6 @@
    "version_min": 1466
   },
   {
-   "id": "centro",
-   "nombre": "Lugo centro detallado",
-   "archivo": "blackcity_centro.pck",
-   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_centro.pck",
-   "bytes": 37882304,
-   "sha256": "c4462d75c7faf54c38953e9316cc9c1a7491dd1ecd5670251dd7f8ba896c2fb3",
-   "version_min": 1479
-  },
-  {
    "id": "norte_c",
    "nombre": "Lugo norte (centro)",
    "archivo": "blackcity_norte_c.pck",
@@ -44,6 +35,15 @@
    "bytes": 61198340,
    "sha256": "f6c8b7be75be9c85debcb398045ef7bec49b75b5dfb6bd8eeb7a7eb4f52bb7a1",
    "version_min": 1466
+  },
+  {
+   "id": "centro",
+   "nombre": "Lugo centro detallado",
+   "archivo": "blackcity_centro.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_centro.pck",
+   "bytes": 37882432,
+   "sha256": "b742be0446a641d8f27525aeb0ce0cad658b94219931ec835206d4917df54792",
+   "version_min": 1479
   }
  ],
  "retirar": [
