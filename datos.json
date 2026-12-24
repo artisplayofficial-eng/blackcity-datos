@@ -23,8 +23,8 @@
    "nombre": "Lugo norte (centro)",
    "archivo": "blackcity_norte_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_c.pck",
-   "bytes": 17753804,
-   "sha256": "b71e3167127da6ecb1eef0cf2acbe3c15e61af767acbc2e812fcfda687bfc26f",
+   "bytes": 17782236,
+   "sha256": "2e67eed9b1a2efc5c50518fd0a6933024f817b44e18dbd257abcf03c4d1073b7",
    "version_min": 1466
   },
   {
@@ -32,8 +32,8 @@
    "nombre": "Lugo norte (oeste)",
    "archivo": "blackcity_norte_o.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_o.pck",
-   "bytes": 61198340,
-   "sha256": "f6c8b7be75be9c85debcb398045ef7bec49b75b5dfb6bd8eeb7a7eb4f52bb7a1",
+   "bytes": 64282708,
+   "sha256": "1917400d61a6bb7938f50c227d5da022600864807730e9e9c73ec9ffb28e65a9",
    "version_min": 1466
   },
   {
@@ -44,6 +44,24 @@
    "bytes": 37882432,
    "sha256": "b742be0446a641d8f27525aeb0ce0cad658b94219931ec835206d4917df54792",
    "version_min": 1479
+  },
+  {
+   "id": "norte_p",
+   "nombre": "Lugo norte (oeste lejano)",
+   "archivo": "blackcity_norte_p.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_p.pck",
+   "bytes": 15817196,
+   "sha256": "5999fb21a6384095535e17c4e9cefa0fdb597649ca987c056bd2f09124d63b96",
+   "version_min": 1466
+  },
+  {
+   "id": "retoques",
+   "nombre": "Retoques de la ciudad",
+   "archivo": "blackcity_retoques.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_retoques.pck",
+   "bytes": 543852,
+   "sha256": "1d3bbbb2efbb071cdce9f23f0ce64f0d2b0c1678cf824d58b3063b9acc1cdea3",
+   "version_min": 1485
   }
  ],
  "retirar": [
