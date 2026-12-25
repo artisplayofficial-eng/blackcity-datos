@@ -5,8 +5,8 @@
    "nombre": "Materiales de las zonas nuevas",
    "archivo": "blackcity_comun.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_comun.pck",
-   "bytes": 7447128,
-   "sha256": "83b8887ef542660e0b099f804943b81d277b1735bb7d164a19b85024c0f8d928",
+   "bytes": 7459896,
+   "sha256": "16e7d2963ef28a5d47622cb04be7defa6af4fc1fe682e492a1046a251401632b",
    "version_min": 1466
   },
   {
@@ -14,8 +14,8 @@
    "nombre": "Lugo norte (este)",
    "archivo": "blackcity_norte_e.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_e.pck",
-   "bytes": 6603948,
-   "sha256": "6ad007058592d001e8704ffc7fecd4ccc66373043ca329d69d992b52aa604b39",
+   "bytes": 18587436,
+   "sha256": "487fc20e4170b5c930d1499cbee70c55b3fad4ed841c1b03563ea20d5be5ab15",
    "version_min": 1466
   },
   {
@@ -23,8 +23,8 @@
    "nombre": "Lugo norte (centro)",
    "archivo": "blackcity_norte_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_c.pck",
-   "bytes": 17782236,
-   "sha256": "2e67eed9b1a2efc5c50518fd0a6933024f817b44e18dbd257abcf03c4d1073b7",
+   "bytes": 18545628,
+   "sha256": "22e926e46c39709cdea2a5026c2b68e9a092208171fb4a61533f857f46b096c6",
    "version_min": 1466
   },
   {
@@ -32,8 +32,8 @@
    "nombre": "Lugo norte (oeste)",
    "archivo": "blackcity_norte_o.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_o.pck",
-   "bytes": 64282708,
-   "sha256": "1917400d61a6bb7938f50c227d5da022600864807730e9e9c73ec9ffb28e65a9",
+   "bytes": 64289652,
+   "sha256": "3cde958f8284a7660a6f5cadb49ef76180b5d60dafb04a1b363b6e07d62fdbf4",
    "version_min": 1466
   },
   {
@@ -50,8 +50,8 @@
    "nombre": "Lugo norte (oeste lejano)",
    "archivo": "blackcity_norte_p.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_norte_p.pck",
-   "bytes": 15817196,
-   "sha256": "5999fb21a6384095535e17c4e9cefa0fdb597649ca987c056bd2f09124d63b96",
+   "bytes": 15813548,
+   "sha256": "a312730f1e5ddf4ce2b2fedbd12194ffdb7eb03e49c536b11be04b744fa9529c",
    "version_min": 1466
   },
   {
@@ -59,8 +59,8 @@
    "nombre": "Retoques de la ciudad",
    "archivo": "blackcity_retoques.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_retoques.pck",
-   "bytes": 780652,
-   "sha256": "f18b6727eea0b2c066811303599a3c2a067a0cf7d7f9b293560b983de93be125",
+   "bytes": 9835460,
+   "sha256": "fabfb513cc2bae007a649fe529ff3d2abeb5ec568465c7f668db8c994629e8dd",
    "version_min": 1485
   }
  ],
