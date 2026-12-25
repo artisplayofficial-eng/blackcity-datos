@@ -55,13 +55,22 @@
    "version_min": 1466
   },
   {
+   "id": "frias",
+   "nombre": "Ponte de Friás",
+   "archivo": "blackcity_frias.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_frias.pck",
+   "bytes": 43378592,
+   "sha256": "0191cf32dc65e83d7960445889f44fd665b87168385ea8db82970df68a658590",
+   "version_min": 1493
+  },
+  {
    "id": "retoques",
    "nombre": "Retoques de la ciudad",
    "archivo": "blackcity_retoques.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_retoques.pck",
-   "bytes": 9835460,
-   "sha256": "fabfb513cc2bae007a649fe529ff3d2abeb5ec568465c7f668db8c994629e8dd",
-   "version_min": 1485
+   "bytes": 9837764,
+   "sha256": "eb3587fafd1cd1e5b1082ac09c4b98af6e5724338578107ce09c3e558dbeb361",
+   "version_min": 1493
   }
  ],
  "retirar": [
