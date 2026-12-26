@@ -59,9 +59,9 @@
    "nombre": "Ponte de Friás",
    "archivo": "blackcity_frias.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_frias.pck",
-   "bytes": 43378592,
-   "sha256": "0191cf32dc65e83d7960445889f44fd665b87168385ea8db82970df68a658590",
-   "version_min": 1493
+   "bytes": 47237824,
+   "sha256": "2d42c9cceeb61b0e6afea34c31da9ec4d9d02da055d469d11e158f774642abd0",
+   "version_min": 1498
   },
   {
    "id": "retoques",
@@ -71,6 +71,15 @@
    "bytes": 9837764,
    "sha256": "eb3587fafd1cd1e5b1082ac09c4b98af6e5724338578107ce09c3e558dbeb361",
    "version_min": 1493
+  },
+  {
+   "id": "tren",
+   "nombre": "Estación de tren",
+   "archivo": "blackcity_tren.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_tren.pck",
+   "bytes": 13100568,
+   "sha256": "b6a045648250b25f0f63f1d75124210aa5e246703dab2c7007764c115aec55ca",
+   "version_min": 1498
   }
  ],
  "retirar": [
