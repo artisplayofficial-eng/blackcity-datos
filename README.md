@@ -8,6 +8,9 @@ Paquetes de datos de **BlackCity Lugo** (ArtiGames): zonas de la ciudad que el j
 Paquetes:
 - `comun`: materiales y texturas de los edificios de las zonas nuevas.
 - `norte_c`: Lugo norte, parte central (unos 400 m al norte del borde de la ciudad).
+- `sur_a` … `sur_e`: Lugo sur (San Roque, Avenida de Madrid, As Fontiñas, Ronda das Mercedes, Ronda das Fontiñas).
+- `sur_f` … `sur_i`: el lado del río (Parque Rosalía, Fingoi, Magoi, N-VI, río Miño y A Ponte). Necesitan el juego v15.01.
+- `mino`: Ponte Vella y los dos cruces a distinto nivel de la N-VI. Necesita `sur_h` y `sur_i`.
 - `edificios`: edificios a medida de las zonas nuevas (Ronda das Mercedes 43). Necesita `sur_d`.
 
 Datos del mapa: © OpenStreetMap contributors (ODbL).

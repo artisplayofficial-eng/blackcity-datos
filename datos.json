@@ -91,22 +91,31 @@
    "version_min": 1499
   },
   {
+   "id": "mino",
+   "nombre": "Río Miño: Ponte Vella e Santiago",
+   "archivo": "blackcity_mino.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_mino.pck",
+   "bytes": 18558420,
+   "sha256": "7606764768efa2e2544394b0718bb0e6b0737255406c83bf4ccb5334543ee2e9",
+   "version_min": 1501
+  },
+  {
    "id": "sur_a",
    "nombre": "San Roque y Ramón Ferreiro",
    "archivo": "blackcity_sur_a.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_a.pck",
-   "bytes": 12997416,
-   "sha256": "48da8eafe96ab1fdc64023ac9f362ffc8b5875f740519fee7efca2667cd60f10",
-   "version_min": 1499
+   "bytes": 12988504,
+   "sha256": "87b59a7293fbe2be0e95b5e4f6c89026b27b6eafd1e415e4cbd363d7d3de78a2",
+   "version_min": 1501
   },
   {
    "id": "sur_b",
    "nombre": "Avenida de Madrid y Fingoi",
    "archivo": "blackcity_sur_b.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_b.pck",
-   "bytes": 10882472,
-   "sha256": "8360b92940a300d4573d59b8918eee51f9afde0867d6e29b7c545a76693dea5b",
-   "version_min": 1499
+   "bytes": 10891784,
+   "sha256": "0f05b6e05ad78f441429a7c609bf56b6a9fd62b9d548f9d9bdb38350dbc316ec",
+   "version_min": 1501
   },
   {
    "id": "sur_c",
@@ -134,6 +143,42 @@
    "bytes": 3890136,
    "sha256": "9f6434ea25a9e29cac22fc4d4a10c2ea6e58a59a6cacfef93ca921df86164adf",
    "version_min": 1499
+  },
+  {
+   "id": "sur_f",
+   "nombre": "Parque Rosalía e Fingoi",
+   "archivo": "blackcity_sur_f.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_f.pck",
+   "bytes": 9401688,
+   "sha256": "a490082cc377c8b6639cdf661551ca798f222b1ac76cb2f08830bd14aa03757f",
+   "version_min": 1501
+  },
+  {
+   "id": "sur_g",
+   "nombre": "Magoi e Auditorio",
+   "archivo": "blackcity_sur_g.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_g.pck",
+   "bytes": 7454668,
+   "sha256": "4b166e612a76d55d2a77fadd5e576ad7610b5f5c44f4357c9d3a66bbdc90a217",
+   "version_min": 1501
+  },
+  {
+   "id": "sur_h",
+   "nombre": "Costas do Parque e N-VI",
+   "archivo": "blackcity_sur_h.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_h.pck",
+   "bytes": 5071916,
+   "sha256": "d35e1454cf7d88455202f4b45449d28428596d5d94154d6dd3d466f561103a67",
+   "version_min": 1501
+  },
+  {
+   "id": "sur_i",
+   "nombre": "Río Miño e A Ponte",
+   "archivo": "blackcity_sur_i.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_i.pck",
+   "bytes": 4684860,
+   "sha256": "317571f35c63fd198ca64247d218233b74243121afbca8a63193167445c192a9",
+   "version_min": 1501
   }
  ],
  "retirar": [
