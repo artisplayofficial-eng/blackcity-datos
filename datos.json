@@ -82,12 +82,21 @@
    "version_min": 1498
   },
   {
+   "id": "edificios",
+   "nombre": "Edificios a medida",
+   "archivo": "blackcity_edificios.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_edificios.pck",
+   "bytes": 20128256,
+   "sha256": "3b7ebef9e881aff3c4288b37013eb235e68ddb0c2f3e645a6e3efd7d5ba7e1ba",
+   "version_min": 1499
+  },
+  {
    "id": "sur_a",
    "nombre": "San Roque y Ramón Ferreiro",
    "archivo": "blackcity_sur_a.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_a.pck",
-   "bytes": 12978440,
-   "sha256": "5d488e52952ac4d44c9958dbee1db8602354fef8264e7a6b1f91b5670b663bf2",
+   "bytes": 12997416,
+   "sha256": "48da8eafe96ab1fdc64023ac9f362ffc8b5875f740519fee7efca2667cd60f10",
    "version_min": 1499
   },
   {
@@ -95,8 +104,8 @@
    "nombre": "Avenida de Madrid y Fingoi",
    "archivo": "blackcity_sur_b.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_b.pck",
-   "bytes": 10988744,
-   "sha256": "7fbbcd631376abdf436acd676d6637584bea8ec9f4fb98dee750aeab3e2dfed6",
+   "bytes": 10882472,
+   "sha256": "8360b92940a300d4573d59b8918eee51f9afde0867d6e29b7c545a76693dea5b",
    "version_min": 1499
   },
   {
@@ -104,8 +113,8 @@
    "nombre": "As Fontiñas y Montirón",
    "archivo": "blackcity_sur_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_c.pck",
-   "bytes": 9116760,
-   "sha256": "97a69c7123fd000085a56bede089809593dcf595e7f360abdd4dac51b31be653",
+   "bytes": 9050824,
+   "sha256": "8dd865ea0e83ae1c3bc138a59e3d22e57c5cd3f57e3febf3ec0a56561cfd3f1d",
    "version_min": 1499
   },
   {
@@ -113,8 +122,8 @@
    "nombre": "Ronda das Mercedes",
    "archivo": "blackcity_sur_d.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_d.pck",
-   "bytes": 7971016,
-   "sha256": "16c236b6d6417922d63b1594443fd83dd56ba674f6bc7c582c885d7d17c3bc2a",
+   "bytes": 7852152,
+   "sha256": "eeb6512f9242fc68b0c83af895b79bc4d7c7e8d7e7a555e3c075bd88c6cdeec3",
    "version_min": 1499
   },
   {
@@ -122,8 +131,8 @@
    "nombre": "Ronda das Fontiñas",
    "archivo": "blackcity_sur_e.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_e.pck",
-   "bytes": 3886296,
-   "sha256": "50f379f75de8ff5efbac3fa2741a9890b0095876ed1fa6498b4f3aadc7e7c3c1",
+   "bytes": 3890136,
+   "sha256": "9f6434ea25a9e29cac22fc4d4a10c2ea6e58a59a6cacfef93ca921df86164adf",
    "version_min": 1499
   }
  ],

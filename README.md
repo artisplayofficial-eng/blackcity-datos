@@ -8,5 +8,6 @@ Paquetes de datos de **BlackCity Lugo** (ArtiGames): zonas de la ciudad que el j
 Paquetes:
 - `comun`: materiales y texturas de los edificios de las zonas nuevas.
 - `norte_c`: Lugo norte, parte central (unos 400 m al norte del borde de la ciudad).
+- `edificios`: edificios a medida de las zonas nuevas (Ronda das Mercedes 43). Necesita `sur_d`.
 
 Datos del mapa: © OpenStreetMap contributors (ODbL).
