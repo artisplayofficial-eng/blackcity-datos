@@ -100,6 +100,16 @@
    "version_min": 1501
   },
   {
+   "id": "rato",
+   "nombre": "Río Rato: viaduto da Chanca e pontes",
+   "archivo": "blackcity_rato.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato.pck",
+   "bytes": 6006184,
+   "sha256": "068d0e1033e2448fe36a0bf8ed80601e2e1979f4d0380cb11e12f4ecc3455a1c",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
    "id": "sur_a",
    "nombre": "San Roque y Ramón Ferreiro",
    "archivo": "blackcity_sur_a.pck",
@@ -122,27 +132,27 @@
    "nombre": "As Fontiñas y Montirón",
    "archivo": "blackcity_sur_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_c.pck",
-   "bytes": 9050824,
-   "sha256": "8dd865ea0e83ae1c3bc138a59e3d22e57c5cd3f57e3febf3ec0a56561cfd3f1d",
-   "version_min": 1499
+   "bytes": 8972136,
+   "sha256": "6f0a8b270b290d3867ae6b3aae8cebf3b6c7470b180c4a585c8665d60a9dfa18",
+   "version_min": 1502
   },
   {
    "id": "sur_d",
    "nombre": "Ronda das Mercedes",
    "archivo": "blackcity_sur_d.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_d.pck",
-   "bytes": 7852152,
-   "sha256": "eeb6512f9242fc68b0c83af895b79bc4d7c7e8d7e7a555e3c075bd88c6cdeec3",
-   "version_min": 1499
+   "bytes": 7765592,
+   "sha256": "d490d6f399ecd66b5d5775c7593274df8523f4a74fb052caa6faac2172caf35e",
+   "version_min": 1502
   },
   {
    "id": "sur_e",
    "nombre": "Ronda das Fontiñas",
    "archivo": "blackcity_sur_e.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_e.pck",
-   "bytes": 3890136,
-   "sha256": "9f6434ea25a9e29cac22fc4d4a10c2ea6e58a59a6cacfef93ca921df86164adf",
-   "version_min": 1499
+   "bytes": 3867176,
+   "sha256": "2d592c80d99562bd84c7072c3cd5aaf1eb40b3a51d3da1af0e60d13b030087a6",
+   "version_min": 1502
   },
   {
    "id": "sur_f",
@@ -179,6 +189,126 @@
    "bytes": 4684860,
    "sha256": "317571f35c63fd198ca64247d218233b74243121afbca8a63193167445c192a9",
    "version_min": 1501
+  },
+  {
+   "id": "rato_a",
+   "nombre": "O Portiño e Ripanzo",
+   "archivo": "blackcity_rato_a.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_a.pck",
+   "bytes": 6201680,
+   "sha256": "a5d24c7eeb16f333379b81aae32e5c86071525d574a29e5843473e306d716cc7",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_b",
+   "nombre": "Rúa de Galegos",
+   "archivo": "blackcity_rato_b.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_b.pck",
+   "bytes": 2745484,
+   "sha256": "00f4c63be3929fb0e4ecc3e9848bd3663a5c40896cbb49c32374a130643e51f7",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_c",
+   "nombre": "Viaduto da Chanca",
+   "archivo": "blackcity_rato_c.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_c.pck",
+   "bytes": 4788496,
+   "sha256": "7e1784a6d673a3e0d5f7505fb0814ee00c946dbb5546578597a702aacc2da95d",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_d",
+   "nombre": "Galegos e Fervedoira",
+   "archivo": "blackcity_rato_d.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_d.pck",
+   "bytes": 2447052,
+   "sha256": "d6f17d5ea91931e6b6c07636a96772a20c14e7753dbd32826695414180d17a49",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_e",
+   "nombre": "San Eufrasio (oeste)",
+   "archivo": "blackcity_rato_e.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_e.pck",
+   "bytes": 4149232,
+   "sha256": "f5364536919af4ecf7bd7b7452a0ba10213be40c29aacef5215745369535f821",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_f",
+   "nombre": "San Eufrasio (leste)",
+   "archivo": "blackcity_rato_f.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_f.pck",
+   "bytes": 4285020,
+   "sha256": "05aed55c53135fd9e7380f5775eaee8459eb9a2ea01b302e7f723fc5747f837a",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_g",
+   "nombre": "Paseo do Río Rato",
+   "archivo": "blackcity_rato_g.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_g.pck",
+   "bytes": 4611680,
+   "sha256": "eca52e88b439b463604345ea44fa665907474fa9764051e946a3087f2bc20231",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_h",
+   "nombre": "Val do Río Rato",
+   "archivo": "blackcity_rato_h.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_h.pck",
+   "bytes": 3531776,
+   "sha256": "6f9e5baaf81310e1f2a6e318fc115ceb817768581ca95659b7f72e49c13508a0",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_i",
+   "nombre": "Montirón e Illa da Toxa",
+   "archivo": "blackcity_rato_i.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_i.pck",
+   "bytes": 2290188,
+   "sha256": "1e5a16c16bd24718213f5cd28449fbe19b47aad0db2806bbba63bf008886508d",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_j",
+   "nombre": "Penoulos e As Illas",
+   "archivo": "blackcity_rato_j.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_j.pck",
+   "bytes": 3865200,
+   "sha256": "0e581eed8e8e99229865a4f3abf6a02dc074af7c7242f1788f137c2e2154759e",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_k",
+   "nombre": "Rúa das Artes e Montirón",
+   "archivo": "blackcity_rato_k.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_k.pck",
+   "bytes": 5374492,
+   "sha256": "24623eb919bd0fb64f4770f2538b19f427182ea41bb97eef1d5b5a7c2567d356",
+   "version_min": 1502,
+   "capa": 1502
+  },
+  {
+   "id": "rato_l",
+   "nombre": "Veterinaria e Rof Codina",
+   "archivo": "blackcity_rato_l.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_l.pck",
+   "bytes": 3115552,
+   "sha256": "e2e11c9014cfdd527a05612062d7df9fcd87e48eb9ca4e7f653bc34467b5211b",
+   "version_min": 1502,
+   "capa": 1502
   }
  ],
  "retirar": [

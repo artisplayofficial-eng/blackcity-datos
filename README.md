@@ -11,6 +11,8 @@ Paquetes:
 - `sur_a` … `sur_e`: Lugo sur (San Roque, Avenida de Madrid, As Fontiñas, Ronda das Mercedes, Ronda das Fontiñas).
 - `sur_f` … `sur_i`: el lado del río (Parque Rosalía, Fingoi, Magoi, N-VI, río Miño y A Ponte). Necesitan el juego v15.01.
 - `mino`: Ponte Vella y los dos cruces a distinto nivel de la N-VI. Necesita `sur_h` y `sur_i`.
+- `rato_a` … `rato_l`: Lugo este (O Portiño, Galegos, viaducto da Chanca, San Eufrasio, valle del río Rato, Montirón, Veterinaria). Necesitan el juego v15.02.
+- `rato`: viaducto da Chanca, puentes, pasarelas y pasos inferiores del lado este. Necesita `mino` y las doce `rato_*`.
 - `edificios`: edificios a medida de las zonas nuevas (Ronda das Mercedes 43). Necesita `sur_d`.
 
 Datos del mapa: © OpenStreetMap contributors (ODbL).
