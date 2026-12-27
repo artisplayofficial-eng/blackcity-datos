@@ -80,6 +80,51 @@
    "bytes": 13100568,
    "sha256": "b6a045648250b25f0f63f1d75124210aa5e246703dab2c7007764c115aec55ca",
    "version_min": 1498
+  },
+  {
+   "id": "sur_a",
+   "nombre": "San Roque y Ramón Ferreiro",
+   "archivo": "blackcity_sur_a.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_a.pck",
+   "bytes": 12978440,
+   "sha256": "5d488e52952ac4d44c9958dbee1db8602354fef8264e7a6b1f91b5670b663bf2",
+   "version_min": 1499
+  },
+  {
+   "id": "sur_b",
+   "nombre": "Avenida de Madrid y Fingoi",
+   "archivo": "blackcity_sur_b.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_b.pck",
+   "bytes": 10988744,
+   "sha256": "7fbbcd631376abdf436acd676d6637584bea8ec9f4fb98dee750aeab3e2dfed6",
+   "version_min": 1499
+  },
+  {
+   "id": "sur_c",
+   "nombre": "As Fontiñas y Montirón",
+   "archivo": "blackcity_sur_c.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_c.pck",
+   "bytes": 9116760,
+   "sha256": "97a69c7123fd000085a56bede089809593dcf595e7f360abdd4dac51b31be653",
+   "version_min": 1499
+  },
+  {
+   "id": "sur_d",
+   "nombre": "Ronda das Mercedes",
+   "archivo": "blackcity_sur_d.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_d.pck",
+   "bytes": 7971016,
+   "sha256": "16c236b6d6417922d63b1594443fd83dd56ba674f6bc7c582c885d7d17c3bc2a",
+   "version_min": 1499
+  },
+  {
+   "id": "sur_e",
+   "nombre": "Ronda das Fontiñas",
+   "archivo": "blackcity_sur_e.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_e.pck",
+   "bytes": 3886296,
+   "sha256": "50f379f75de8ff5efbac3fa2741a9890b0095876ed1fa6498b4f3aadc7e7c3c1",
+   "version_min": 1499
   }
  ],
  "retirar": [
