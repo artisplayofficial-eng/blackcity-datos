@@ -14,6 +14,6 @@ Paquetes:
 - `rato_a` … `rato_l`: Lugo este (O Portiño, Galegos, viaducto da Chanca, San Eufrasio, valle del río Rato, Montirón, Veterinaria). Necesitan el juego v15.02.
 - `rato`: viaducto da Chanca, puentes, pasarelas y pasos inferiores del lado este. Necesita `mino` y las doce `rato_*`.
 - `edificios`: edificios a medida de las zonas nuevas (Ronda das Mercedes 43). Necesita `sur_d`.
-- `edificios2`: más edificios a medida (edificio de teléfonos de la Rúa Dinán y su torre de antenas). Necesita el juego v15.04.
+- `edificios2`: más edificios a medida (edificio de teléfonos de la Rúa Dinán con su torre de antenas y residencia de la Rúa das Hermanitas / San Roque con su jardín). Necesita el juego v15.04.
 
 Datos del mapa: © OpenStreetMap contributors (ODbL).
