@@ -329,6 +329,16 @@
    "sha256": "e2e11c9014cfdd527a05612062d7df9fcd87e48eb9ca4e7f653bc34467b5211b",
    "version_min": 1502,
    "capa": 1502
+  },
+  {
+   "id": "coches",
+   "nombre": "Coches nuevos",
+   "archivo": "blackcity_coches.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_coches.pck",
+   "bytes": 12468876,
+   "sha256": "2c96e363420297424afecc035c5cf463a955b0e3024f5eba6cc52a5de80777b5",
+   "version_min": 1508,
+   "capa": 1508
   }
  ],
  "retirar": [

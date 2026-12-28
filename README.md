@@ -16,5 +16,6 @@ Paquetes:
 - `edificios`: edificios a medida de las zonas nuevas (Ronda das Mercedes 43). Necesita `sur_d`.
 - `edificios2`: más edificios a medida (edificio de teléfonos de la Rúa Dinán con su torre de antenas y residencia de la Rúa das Hermanitas / San Roque con su jardín). Necesita el juego v15.04.
 - `edificios3`: más edificios a medida (fila de la Rúa San Roque, del n.º 56 al solar de la esquina, pegada a la residencia). Necesita el juego v15.04.
+- `coches`: coches propios de BlackCity (Trebón, súper SUV). Necesita el juego v15.08.
 
 Datos del mapa: © OpenStreetMap contributors (ODbL).
