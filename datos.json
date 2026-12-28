@@ -95,10 +95,20 @@
    "nombre": "Edificios a medida 2",
    "archivo": "blackcity_edificios2.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_edificios2.pck",
-   "bytes": 28968716,
-   "sha256": "89d36fe1c078687676b442ef30db4bc28427cbc1d6f72904428e2027a662b033",
+   "bytes": 28970364,
+   "sha256": "c102f3d39cf7e92d6f97f67a6aaa35c7ae75540061bc0c99bd0a864896895c09",
    "version_min": 1504,
-   "capa": 1506
+   "capa": 1507
+  },
+  {
+   "id": "edificios3",
+   "nombre": "Edificios a medida 3",
+   "archivo": "blackcity_edificios3.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_edificios3.pck",
+   "bytes": 19795792,
+   "sha256": "60f5cebe52366127c96a5f345d3b8136230ea964cc5f9c967bdb457cbe52c4c2",
+   "version_min": 1504,
+   "capa": 1507
   },
   {
    "id": "mino",
