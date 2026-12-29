@@ -111,6 +111,16 @@
    "capa": 1512
   },
   {
+   "id": "froilan",
+   "nombre": "Rúa San Froilán",
+   "archivo": "blackcity_froilan.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_froilan.pck",
+   "bytes": 10287504,
+   "sha256": "bd06c2e96cd6dad9df9fcd3d42be7b100d7658d06334561d60ca40cd36e45184",
+   "version_min": 1504,
+   "capa": 1514
+  },
+  {
    "id": "edificios2",
    "nombre": "Edificios a medida 2",
    "archivo": "blackcity_edificios2.pck",
