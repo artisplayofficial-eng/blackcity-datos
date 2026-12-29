@@ -95,10 +95,20 @@
    "nombre": "Praza de Ferrol",
    "archivo": "blackcity_ferrol.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_ferrol.pck",
-   "bytes": 27738688,
-   "sha256": "760278123a7527e9390ce8c91fc0dbaca6d16b4c47a6e1aaa84dc3c4b91ef665",
+   "bytes": 27540072,
+   "sha256": "3a2ddf949f150171340f18e885963a73c09c3c8605d3ffea1cc9b716a49edb9d",
    "version_min": 1504,
-   "capa": 1510
+   "capa": 1511
+  },
+  {
+   "id": "marcos",
+   "nombre": "Rúa San Marcos",
+   "archivo": "blackcity_marcos.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_marcos.pck",
+   "bytes": 9663748,
+   "sha256": "7892aff1e74119c95bf28b674e599a12cb1d8e12f7ca61d77394729e93980c76",
+   "version_min": 1504,
+   "capa": 1512
   },
   {
    "id": "edificios2",
