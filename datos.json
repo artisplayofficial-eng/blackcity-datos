@@ -91,6 +91,16 @@
    "version_min": 1499
   },
   {
+   "id": "ferrol",
+   "nombre": "Praza de Ferrol",
+   "archivo": "blackcity_ferrol.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_ferrol.pck",
+   "bytes": 27738688,
+   "sha256": "760278123a7527e9390ce8c91fc0dbaca6d16b4c47a6e1aaa84dc3c4b91ef665",
+   "version_min": 1504,
+   "capa": 1510
+  },
+  {
    "id": "edificios2",
    "nombre": "Edificios a medida 2",
    "archivo": "blackcity_edificios2.pck",
@@ -339,16 +349,6 @@
    "sha256": "2c96e363420297424afecc035c5cf463a955b0e3024f5eba6cc52a5de80777b5",
    "version_min": 1508,
    "capa": 1508
-  },
-  {
-   "id": "ferrol",
-   "nombre": "Praza de Ferrol",
-   "archivo": "blackcity_ferrol.pck",
-   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_ferrol.pck",
-   "bytes": 23517416,
-   "sha256": "36015da4e6d2564320549e0bab2423d73b88b7cdab685d390c64158f8477ca9c",
-   "version_min": 1504,
-   "capa": 1509
   }
  ],
  "retirar": [
