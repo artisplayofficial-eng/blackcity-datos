@@ -121,6 +121,16 @@
    "capa": 1514
   },
   {
+   "id": "catedral",
+   "nombre": "Catedral de Lugo",
+   "archivo": "blackcity_catedral.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_catedral.pck",
+   "bytes": 23968056,
+   "sha256": "447ed9226f0c5c51d6f7432d29a9f48589977e1741a5423de435bc2e6ffd9c4e",
+   "version_min": 1515,
+   "capa": 1515
+  },
+  {
    "id": "edificios2",
    "nombre": "Edificios a medida 2",
    "archivo": "blackcity_edificios2.pck",
