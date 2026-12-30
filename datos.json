@@ -389,6 +389,16 @@
    "sha256": "76598443d03b1a12af663e16c9b0b152ef30da4a773eb607de799f508a5dc166",
    "version_min": 1517,
    "capa": 1517
+  },
+  {
+   "id": "rally",
+   "nombre": "Sonido de la moto de rally",
+   "archivo": "blackcity_rally.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rally.pck",
+   "bytes": 795180,
+   "sha256": "1466031d3bbec2c6360cec4e4cba4d2ec22dec75eb8588c25c68d41a164d1f58",
+   "version_min": 1523,
+   "capa": 1523
   }
  ],
  "retirar": [
