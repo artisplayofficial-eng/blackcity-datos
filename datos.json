@@ -174,90 +174,90 @@
    "nombre": "San Roque y Ramón Ferreiro",
    "archivo": "blackcity_sur_a.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_a.pck",
-   "bytes": 12988504,
-   "sha256": "87b59a7293fbe2be0e95b5e4f6c89026b27b6eafd1e415e4cbd363d7d3de78a2",
-   "version_min": 1501
+   "bytes": 13062284,
+   "sha256": "2b391cc38c2f7ffac1431ecef7564b2bef8d13c6e163c3b99e5c93dc43729833",
+   "version_min": 1524
   },
   {
    "id": "sur_b",
    "nombre": "Avenida de Madrid y Fingoi",
    "archivo": "blackcity_sur_b.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_b.pck",
-   "bytes": 10891784,
-   "sha256": "0f05b6e05ad78f441429a7c609bf56b6a9fd62b9d548f9d9bdb38350dbc316ec",
-   "version_min": 1501
+   "bytes": 10915968,
+   "sha256": "84e52a79849877e58b955a9bad71f27d72f39ef7ba58757ed523c79a918b57f7",
+   "version_min": 1524
   },
   {
    "id": "sur_c",
    "nombre": "As Fontiñas y Montirón",
    "archivo": "blackcity_sur_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_c.pck",
-   "bytes": 8972136,
-   "sha256": "6f0a8b270b290d3867ae6b3aae8cebf3b6c7470b180c4a585c8665d60a9dfa18",
-   "version_min": 1502
+   "bytes": 9044916,
+   "sha256": "9d10beed0048617b31202bb9a86ae6181f480269a57e618696a025d59978c5ee",
+   "version_min": 1524
   },
   {
    "id": "sur_d",
    "nombre": "Ronda das Mercedes",
    "archivo": "blackcity_sur_d.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_d.pck",
-   "bytes": 7765592,
-   "sha256": "d490d6f399ecd66b5d5775c7593274df8523f4a74fb052caa6faac2172caf35e",
-   "version_min": 1502
+   "bytes": 7850856,
+   "sha256": "2468bf0890e9c843149cb88f608ca72b36b5aa93df6a167b57f1508c916610f8",
+   "version_min": 1524
   },
   {
    "id": "sur_e",
    "nombre": "Ronda das Fontiñas",
    "archivo": "blackcity_sur_e.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_e.pck",
-   "bytes": 3867176,
-   "sha256": "2d592c80d99562bd84c7072c3cd5aaf1eb40b3a51d3da1af0e60d13b030087a6",
-   "version_min": 1502
+   "bytes": 3915908,
+   "sha256": "76d26c9dca5f4bafeef1c68d61b52d136565de4e229114ab873cf89c88cfdda7",
+   "version_min": 1524
   },
   {
    "id": "sur_f",
    "nombre": "Parque Rosalía e Fingoi",
    "archivo": "blackcity_sur_f.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_f.pck",
-   "bytes": 9401688,
-   "sha256": "a490082cc377c8b6639cdf661551ca798f222b1ac76cb2f08830bd14aa03757f",
-   "version_min": 1501
+   "bytes": 9282960,
+   "sha256": "65109006b432af20219b61d507119eea0287b42e1872f381c44939bb2b486419",
+   "version_min": 1524
   },
   {
    "id": "sur_g",
    "nombre": "Magoi e Auditorio",
    "archivo": "blackcity_sur_g.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_g.pck",
-   "bytes": 7454668,
-   "sha256": "4b166e612a76d55d2a77fadd5e576ad7610b5f5c44f4357c9d3a66bbdc90a217",
-   "version_min": 1501
+   "bytes": 7472308,
+   "sha256": "0545235edbb1ed3faec6cb2256d6753e2f1ec0a9f33a2e2b3fb0124d154ac736",
+   "version_min": 1524
   },
   {
    "id": "sur_h",
    "nombre": "Costas do Parque e N-VI",
    "archivo": "blackcity_sur_h.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_h.pck",
-   "bytes": 5071916,
-   "sha256": "d35e1454cf7d88455202f4b45449d28428596d5d94154d6dd3d466f561103a67",
-   "version_min": 1501
+   "bytes": 5096924,
+   "sha256": "7795245dcd9a1e85c2d737293f8e6e6a2884f80638b180103a6e9d8196b82b6a",
+   "version_min": 1524
   },
   {
    "id": "sur_i",
    "nombre": "Río Miño e A Ponte",
    "archivo": "blackcity_sur_i.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_sur_i.pck",
-   "bytes": 4684860,
-   "sha256": "317571f35c63fd198ca64247d218233b74243121afbca8a63193167445c192a9",
-   "version_min": 1501
+   "bytes": 4724912,
+   "sha256": "0b5c0c8404daee498457bc3f163cc4255bb7918d34db4dfa2b025042d14a16bd",
+   "version_min": 1524
   },
   {
    "id": "rato_a",
    "nombre": "O Portiño e Ripanzo",
    "archivo": "blackcity_rato_a.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_a.pck",
-   "bytes": 6201680,
-   "sha256": "a5d24c7eeb16f333379b81aae32e5c86071525d574a29e5843473e306d716cc7",
-   "version_min": 1502,
+   "bytes": 6242492,
+   "sha256": "e7192d03083a20ec0cc4c121bdf2d9f1c2f939a59a8eecf58d4c3ef97d3169da",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -265,9 +265,9 @@
    "nombre": "Rúa de Galegos",
    "archivo": "blackcity_rato_b.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_b.pck",
-   "bytes": 2745484,
-   "sha256": "00f4c63be3929fb0e4ecc3e9848bd3663a5c40896cbb49c32374a130643e51f7",
-   "version_min": 1502,
+   "bytes": 2762136,
+   "sha256": "064a197c86f69377dcb010becbbe0a1887bccea5b6dc904047c6156c725f31e2",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -275,9 +275,9 @@
    "nombre": "Viaduto da Chanca",
    "archivo": "blackcity_rato_c.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_c.pck",
-   "bytes": 4788496,
-   "sha256": "7e1784a6d673a3e0d5f7505fb0814ee00c946dbb5546578597a702aacc2da95d",
-   "version_min": 1502,
+   "bytes": 4775484,
+   "sha256": "5b1b751eca3b6bfaa7e88cfbad12e08c25025a02b4e06df3dc63426ee2b995b0",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -285,9 +285,9 @@
    "nombre": "Galegos e Fervedoira",
    "archivo": "blackcity_rato_d.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_d.pck",
-   "bytes": 2447052,
-   "sha256": "d6f17d5ea91931e6b6c07636a96772a20c14e7753dbd32826695414180d17a49",
-   "version_min": 1502,
+   "bytes": 2463224,
+   "sha256": "995032a2a4e8e78d25fdb1e01f39b4af132dbd7092ebfe89dbe1e75b903240f4",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -295,9 +295,9 @@
    "nombre": "San Eufrasio (oeste)",
    "archivo": "blackcity_rato_e.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_e.pck",
-   "bytes": 4149232,
-   "sha256": "f5364536919af4ecf7bd7b7452a0ba10213be40c29aacef5215745369535f821",
-   "version_min": 1502,
+   "bytes": 4161084,
+   "sha256": "0f3587a2d45773f967f7c62be00ea7a9603e5f9ed390f104b8786316e366c9db",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -305,9 +305,9 @@
    "nombre": "San Eufrasio (leste)",
    "archivo": "blackcity_rato_f.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_f.pck",
-   "bytes": 4285020,
-   "sha256": "05aed55c53135fd9e7380f5775eaee8459eb9a2ea01b302e7f723fc5747f837a",
-   "version_min": 1502,
+   "bytes": 4313912,
+   "sha256": "5d89f329eb49192d025b358f3f1742d22b73c7c0c67d459fb72b0a27ca8539d9",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -315,9 +315,9 @@
    "nombre": "Paseo do Río Rato",
    "archivo": "blackcity_rato_g.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_g.pck",
-   "bytes": 4611680,
-   "sha256": "eca52e88b439b463604345ea44fa665907474fa9764051e946a3087f2bc20231",
-   "version_min": 1502,
+   "bytes": 4634348,
+   "sha256": "f1bf78ea2216302a9142f5ad818455e9d390311f9a96f895122dce8cab043816",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -325,9 +325,9 @@
    "nombre": "Val do Río Rato",
    "archivo": "blackcity_rato_h.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_h.pck",
-   "bytes": 3531776,
-   "sha256": "6f9e5baaf81310e1f2a6e318fc115ceb817768581ca95659b7f72e49c13508a0",
-   "version_min": 1502,
+   "bytes": 3549804,
+   "sha256": "2b77f84e99069f3ca2e0ea9dc0f9494258aacd3f203c122b68e92cfec997678f",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -335,9 +335,9 @@
    "nombre": "Montirón e Illa da Toxa",
    "archivo": "blackcity_rato_i.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_i.pck",
-   "bytes": 2290188,
-   "sha256": "1e5a16c16bd24718213f5cd28449fbe19b47aad0db2806bbba63bf008886508d",
-   "version_min": 1502,
+   "bytes": 2315384,
+   "sha256": "c4d843c84e398424ddf834541a4227082781b0d8070cbac0478299fd8ba2c6eb",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -345,9 +345,9 @@
    "nombre": "Penoulos e As Illas",
    "archivo": "blackcity_rato_j.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_j.pck",
-   "bytes": 3865200,
-   "sha256": "0e581eed8e8e99229865a4f3abf6a02dc074af7c7242f1788f137c2e2154759e",
-   "version_min": 1502,
+   "bytes": 3888940,
+   "sha256": "0de076027329a69f2fbbed57d0ba70bc2dadf25cdcf583baead8cbda9fc4ed60",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -355,9 +355,9 @@
    "nombre": "Rúa das Artes e Montirón",
    "archivo": "blackcity_rato_k.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_k.pck",
-   "bytes": 5374492,
-   "sha256": "24623eb919bd0fb64f4770f2538b19f427182ea41bb97eef1d5b5a7c2567d356",
-   "version_min": 1502,
+   "bytes": 5326600,
+   "sha256": "906394d15fe306f30c5d0a1d8021ca15476dbad42f6b86f952f6c1f78b98c35c",
+   "version_min": 1524,
    "capa": 1502
   },
   {
@@ -365,9 +365,9 @@
    "nombre": "Veterinaria e Rof Codina",
    "archivo": "blackcity_rato_l.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_rato_l.pck",
-   "bytes": 3115552,
-   "sha256": "e2e11c9014cfdd527a05612062d7df9fcd87e48eb9ca4e7f653bc34467b5211b",
-   "version_min": 1502,
+   "bytes": 3131980,
+   "sha256": "de7ffb13bedd7f02dc1bf7fac564421025b32106a151a0b61d53c79e307e970c",
+   "version_min": 1524,
    "capa": 1502
   },
   {
