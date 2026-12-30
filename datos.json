@@ -379,6 +379,16 @@
    "sha256": "2c96e363420297424afecc035c5cf463a955b0e3024f5eba6cc52a5de80777b5",
    "version_min": 1508,
    "capa": 1508
+  },
+  {
+   "id": "moto",
+   "nombre": "Moto de cross y casco",
+   "archivo": "blackcity_moto.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_moto.pck",
+   "bytes": 20475200,
+   "sha256": "76598443d03b1a12af663e16c9b0b152ef30da4a773eb607de799f508a5dc166",
+   "version_min": 1517,
+   "capa": 1517
   }
  ],
  "retirar": [
