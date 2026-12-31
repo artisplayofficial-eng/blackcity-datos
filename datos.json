@@ -151,6 +151,16 @@
    "capa": 1507
   },
   {
+   "id": "edificios4",
+   "nombre": "Edificios a medida 4",
+   "archivo": "blackcity_edificios4.pck",
+   "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_edificios4.pck",
+   "bytes": 13768932,
+   "sha256": "a21e467876841e3daa451600d49f468e85b5b661824ee06ae6a1588d15c1f509",
+   "version_min": 1528,
+   "capa": 1528
+  },
+  {
    "id": "mino",
    "nombre": "Río Miño: Ponte Vella e Santiago",
    "archivo": "blackcity_mino.pck",
