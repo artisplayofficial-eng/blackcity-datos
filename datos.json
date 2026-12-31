@@ -155,10 +155,10 @@
    "nombre": "Edificios a medida 4",
    "archivo": "blackcity_edificios4.pck",
    "url": "https://raw.githubusercontent.com/artisplayofficial-eng/blackcity-datos/main/paquetes/blackcity_edificios4.pck",
-   "bytes": 13768932,
-   "sha256": "a21e467876841e3daa451600d49f468e85b5b661824ee06ae6a1588d15c1f509",
-   "version_min": 1528,
-   "capa": 1528
+   "bytes": 13755812,
+   "sha256": "638b28559bbeebe7e11f40ffa4b6af84554795f909ee9796fa39a310a3323ec5",
+   "version_min": 1529,
+   "capa": 1529
   },
   {
    "id": "mino",
